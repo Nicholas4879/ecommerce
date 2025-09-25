@@ -1,8 +1,13 @@
 <!DOCTYPE html>
 <html>
-<head><title>Home</title></head>
+<head>
+    <title>Home</title>
+</head>
 <body>
-    <h1>Welcome to Student Portal</h1>
-    <p>Full name: Nicholas Mumo Rogena</p>
+    <h1>Welcome to {{ home_page }} Student Portal</h1>
+    <p>Full name: {{ user_name }}</p>
+
+    <!-- ✅ Add this line to link to the About page -->
+    <p><a href="{% url 'about' %}">Go to About Page</a></p>
 </body>
 </html>

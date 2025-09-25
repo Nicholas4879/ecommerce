@@ -1,7 +1,15 @@
 from django.shortcuts import render
 
 def home(request):
-    return render(request, 'home.html')
+    context = {
+        "home_page": "Home page",
+        "user_name": "Damian"
+    }
+    return render(request, 'home.html', context)  # 👈 context added
 
 def about(request):
-    return render(request, 'about.html')
+    context = {
+        "about_page": "About Page",
+        "is_admin":False
+    }
+    return render(request, 'about.html', context)  # 👈 context added
